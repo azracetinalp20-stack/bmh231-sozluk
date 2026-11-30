@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "DNS, internetteki site adlarını IP adresine çeviren bir sistem. Biz \"google.com\" yazıyoruz ama bilgisayar aslında sayılarla çalışıyor, DNS de bu ikisi arasında çevirmenlik yapıyor.",
+    "ornek": "Telefon rehberi gibi düşündüm. Rehberde \"Annem\" yazınca numarasını bilmesem de arayabiliyorum. DNS de site adını alıp arkasındaki adresi buluyor."
+  },
+  {
+    "id": 2,
+    "terim": "Durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun bize \"isteğin ne oldu\" diye cevap verdiği üç haneli sayı. 200'lüler her şey yolunda, 400'lüler bizden kaynaklı hata, 500'lüler de sunucunun hatası demek.",
+    "ornek": "Kargo takibindeki \"teslim edildi\" ya da \"adres bulunamadı\" yazıları gibi. Olmayan bir sayfaya girince çıkan 404 hatası da bir durum kodu."
+  },
+  {
+    "id": 3,
+    "terim": "HTTP isteği",
+    "ingilizce": "HTTP Request",
+    "hafta": 3,
+    "tanim": "Tarayıcının sunucuya \"bana şunu ver\" diye gönderdiği mesaj. İçinde ne istediğimiz (GET, POST gibi) ve hangi sayfayı istediğimiz yazıyor, sunucu da buna cevap dönüyor.",
+    "ornek": "Restoranda garsona sipariş vermek gibi. Ben çorba istiyorum, garson mutfağa iletip getiriyor. Tarayıcı da sayfayı istiyor, sunucu gönderiyor."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Commit, dosyalarda yaptığım değişiklikleri kaydetmek demek. Her commit'e kısa bir not yazıyorum, böylece sonra neyi neden değiştirdiğimi görebiliyorum.",
+    "ornek": "Oyunda kayıt noktası almak gibi. Bir şeyi bozarsam geri dönüp o kayda gidebiliyorum."
+  },
+  {
+    "id": 5,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Projenin bütün dosyalarının ve geçmişinin durduğu klasör. Hangi dosya ne zaman değişmiş, hepsi orada tutuluyor.",
+    "ornek": "Benim bmh231-sozluk diye açtığım GitHub reposu gibi. Ödevin bütün dosyaları orada duruyor."
+  },
+  {
+    "id": 6,
+    "terim": "Push",
+    "ingilizce": "Push",
+    "hafta": 4,
+    "tanim": "Bilgisayarımda yaptığım commit'leri GitHub'a göndermek. Push yapmazsam değişiklikler sadece benim bilgisayarımda kalıyor, başkaları göremiyor.",
+    "ornek": "Telefondaki fotoğrafları Drive'a yüklemek gibi. Çektiğim fotoğraf önce telefonda duruyor, yükleyince başka yerden de açabiliyorum."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic Element",
+    "hafta": 5,
+    "tanim": "Semantik etiket, içindeki bölümün ne olduğunu adıyla anlatan HTML etiketi. Her şeyi <div> ile yapmak yerine <header>, <main>, <article> gibi etiketler kullanınca hem tarayıcı hem de ekran okuyucular sayfayı daha iyi anlıyor.",
+    "ornek": "Görev 2'de Bozok ve MDN sitelerine baktığımda iki sitede de en üstteki kısım <header> içindeydi. Ama asıl içerik sadece MDN'de <main> içindeydi, Bozok'ta <main> hiç yoktu. Bir kitapta \"kapak\", \"içindekiler\", \"bölüm\" diye başlık olması gibi, neyin ne olduğu adından belli oluyor."
+  },
+  {
+    "id": 8,
+    "terim": "CSS seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "CSS'te stili hangi elemanlara uygulayacağımı seçtiğim kısım. Etiket adıyla (p), class ile (.kutu) ya da id ile (#baslik) seçebiliyorum.",
+    "ornek": "Sınıfta öğretmenin \"gözlüklüler ayağa kalksın\" demesi gibi. Ben de \"p { color: red; }\" yazınca sayfadaki bütün paragraflar kırmızı oluyor."
+  },
+  {
+    "id": 9,
+    "terim": "Kutu modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "Sayfadaki her elemanın aslında bir kutu gibi düşünülmesi. İçeride içerik var, onun etrafında padding (iç boşluk), sonra border (kenarlık), en dışta da margin (dış boşluk) var.",
+    "ornek": "Kargo kutusu gibi düşündüm. İçindeki ürün içerik, ürünün etrafındaki köpükler padding, kutunun kartonu border, kutuyla diğer kutular arasındaki boşluk da margin."
+  },
+  {
+    "id": 10,
+    "terim": "Değişken",
+    "ingilizce": "Variable",
+    "hafta": 6,
+    "tanim": "Değişken, bir bilgiyi saklamak için ona verdiğim isim. JavaScript'te let ya da const ile tanımlıyorum, sonra o ismi yazınca içindeki değeri kullanabiliyorum.",
+    "ornek": "Üstüne isim yazılmış bir kavanoz gibi düşündüm. \"let yas = 20;\" yazınca \"yas\" adlı kavanoza 20 koymuş oluyorum, let ile tanımladığım için içindekini sonra değiştirebiliyorum da."
+  },
+  {
+    "id": 11,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Belli bir işi yapan kod parçasına isim verip, ihtiyacım olduğunda o ismi çağırarak çalıştırmak. Aynı kodu tekrar tekrar yazmak zorunda kalmıyorum.",
+    "ornek": "Yemek tarifi gibi. Tarifi bir kere yazıyorum, ne zaman o yemeği yapmak istersem tarife bakıyorum. Mesela \"function selamla() { alert('Merhaba'); }\" yazıp selamla() dediğimde her seferinde ekrana Merhaba çıkıyor."
+  },
+  {
+    "id": 12,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML sayfasını JavaScript'in anlayabileceği bir ağaç yapısına çevirmesi. JavaScript bu yapı sayesinde sayfadaki elemanları bulup değiştirebiliyor.",
+    "ornek": "Soy ağacı gibi. En üstte html var, onun altında head ve body, body'nin altında da diğer etiketler. document.querySelector(\"h1\") yazınca o ağaçtan başlığı bulup yazısını değiştirebiliyorum."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "JSON, verileri düzenli bir şekilde yazıp saklamaya ve göndermeye yarayan bir metin biçimi. \"anahtar\": değer şeklinde yazılıyor, hem insanlar okuyabiliyor hem de programlar kolayca anlayabiliyor.",
+    "ornek": "Bir form doldurmak gibi. \"Ad: Azra, Bölüm: Bilgisayar\" yazmak yerine {\"ad\": \"Azra\", \"bolum\": \"Bilgisayar\"} yazılıyor. Görev 3'te MDN'in search-index.json dosyasını açınca da içinde bu şekilde yazılmış bir sürü bilgi gördüm."
+  },
+  {
+    "id": 14,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "İki programın birbiriyle konuşmasını sağlayan kurallar. Bir program başka bir programdan bilgi istiyor, API de bu isteğin nasıl yapılacağını ve cevabın nasıl geleceğini belirliyor.",
+    "ornek": "Restorandaki menü gibi. Mutfağa girip ne var ne yok bakmıyorum, menüden seçip sipariş veriyorum. Hava durumu uygulaması da hava bilgisini kendisi ölçmüyor, bir API'den istiyor."
+  },
+  {
+    "id": 15,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript'te başka bir adresten veri istemek için kullanılan fonksiyon. Cevap hemen gelmediği için sayfa donmadan bekliyor, veri gelince .then() ya da await ile kullanıyorum.",
+    "ornek": "İnternetten sipariş vermek gibi. Siparişi veriyorum ama kargo gelene kadar başka işlerimi yapıyorum, gelince açıyorum. fetch(\"search-index.json\") yazınca da o dosyayı istiyor, gelince .json() ile çevirip içindeki veriyi okuyabiliyorum."
+  },
+  {
+    "id": 16,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Framework, site ya da uygulama yaparken hazır bir yapı ve kurallar sunan araç. Her şeyi sıfırdan yazmak yerine onun verdiği düzene göre kod yazıyorum, bu da işi hızlandırıyor. React, Vue, Angular gibi örnekleri var.",
+    "ornek": "Ev yaparken hazır iskeletin olması gibi. Duvarları, kolonları baştan dökmüyorum, iskeletin üstüne kendi odalarımı yapıyorum. Görev 4'te baktığımda Bozok'ta bir framework yoktu, MDN'de de büyük bir framework yerine Lit adlı daha küçük bir kütüphane kullanılıyordu."
+  },
+  {
+    "id": 17,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Sayfanın tekrar kullanılabilen küçük bir parçası. Kendi HTML'i, stili ve kodu oluyor, bir kere yazıp istediğim yerde kullanabiliyorum.",
+    "ornek": "Lego parçaları gibi. Aynı parçayı farklı yerlere takabiliyorum. MDN'de gördüğüm <mdn-search-modal> da böyle bir bileşen, arama penceresini kendi içinde tutuyor ve sayfada normal bir etiket gibi kullanılıyor."
+  },
+  {
+    "id": 18,
+    "terim": "SPA",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Tek bir HTML sayfası yükleyip, başka bölüme geçtiğimde sayfayı baştan yüklemek yerine sadece değişen kısmı JavaScript ile güncelleyen uygulama. Bu yüzden geçişler daha hızlı oluyor.",
+    "ornek": "Instagram ya da Gmail gibi. Mesajlara ya da başka bir sekmeye geçtiğimde sayfa beyaz olup baştan yüklenmiyor, sadece ortadaki içerik değişiyor."
+  }
+]
