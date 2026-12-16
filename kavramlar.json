@@ -142,5 +142,61 @@
     "hafta": 9,
     "tanim": "Tek bir HTML sayfası yükleyip, başka bölüme geçtiğimde sayfayı baştan yüklemek yerine sadece değişen kısmı JavaScript ile güncelleyen uygulama. Bu yüzden geçişler daha hızlı oluyor.",
     "ornek": "Instagram ya da Gmail gibi. Mesajlara ya da başka bir sekmeye geçtiğimde sayfa beyaz olup baştan yüklenmiyor, sadece ortadaki içerik değişiyor."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfayı sunucu değil, bizim tarayıcımız oluşturuyor. Sunucudan boş gibi bir HTML geliyor, içini JavaScript dolduruyor.",
+    "ornek": "Eve parça parça gelen dolabı kendin kurmak gibi."
+  },
+  {
+    "id": 20,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa sunucuda hazırlanıp bize dolu halde geliyor. Her girişte yeniden hazırlanıyor.",
+    "ornek": "Restoranda yemeğin mutfakta yapılıp önüne hazır gelmesi gibi."
+  },
+  {
+    "id": 21,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfalar site yayınlanmadan önce bir kere hazırlanıyor, giren herkese aynısı gidiyor. O yüzden hızlı açılıyor.",
+    "ornek": "Fırında sabahtan yapılan poğaçalar gibi, gelen hazır alıyor."
+  },
+  {
+    "id": 22,
+    "terim": "Metaframework",
+    "ingilizce": "Metaframework",
+    "hafta": 10,
+    "tanim": "React gibi araçların üstüne kurulan daha kapsamlı bir yapı. Sayfa geçişleri ve SSR gibi şeyler içinde hazır geliyor.",
+    "ornek": "React motorsa Next.js arabanın tamamı gibi."
+  },
+  {
+    "id": 23,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'i tarayıcı dışında da çalıştırmamızı sağlıyor. Böylece sunucu tarafını da JavaScript ile yazabiliyoruz.",
+    "ornek": "Sadece evde konuştuğun dili işte de kullanabilmek gibi."
+  },
+  {
+    "id": 24,
+    "terim": "Express",
+    "ingilizce": "Express.js",
+    "hafta": 11,
+    "tanim": "Node.js ile sunucu yazmayı kolaylaştırıyor. Hangi adrese istek gelirse ne cevap verileceğini bununla ayarlıyoruz.",
+    "ornek": "Hastanede seni doğru odaya yönlendiren danışma gibi."
+  },
+  {
+    "id": 25,
+    "terim": "npm",
+    "ingilizce": "Node Package Manager",
+    "hafta": 11,
+    "tanim": "Başkalarının yazdığı hazır paketleri projemize indirmemizi sağlıyor.",
+    "ornek": "Telefondaki uygulama mağazası gibi, lazım olanı indiriyorsun."
   }
 ]
