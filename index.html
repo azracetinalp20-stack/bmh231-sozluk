@@ -15,6 +15,73 @@
             göre süzülebilen bir Kavram Sözlüğü web sitesi.</p>
         <p>Hazırlayan: Azra Çetinalp</p>
     </header>
+    <section class="arac-cubugu">
+        <label for="arama">Arama:</label>
+        <input type="search" id="arama">
+        <button type="button">Tümü</button>
+        <button type="button">Hafta 3</button>
+        <button type="button">Hafta 4</button>
+        <button type="button">Hafta 5</button>
+        <button type="button">Hafta 6</button>
+        <button type="button">Hafta 7</button>
+
+        <button type="button">Hafta 9</button>
+        <button type="button">Hafta 10</button>
+        <button type="button">Hafta 11</button>
+
+    </section>
+    <main class="kartlar">
+        <article class="kart">
+            <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+            <p class="etiket">Hafta 3</p>
+            <p>DNS, internetteki site adlarını IP adresine çeviren bir sistem. Biz "google.com" yazıyoruz ama bilgisayar
+                aslında sayılarla çalışıyor, DNS de bu ikisi arasında çevirmenlik yapıyor.</p>
+            <p class="ornek"><strong>Örnek:</strong> Telefon rehberi gibi düşündüm. Rehberde "Annem" yazınca numarasını
+                bilmesem de arayabiliyorum. DNS de site adını alıp arkasındaki adresi buluyor.</p>
+        </article>
+        <article class="kart">
+            <h2>HTTP isteği <span class="ingilizce">HTTP Request</span></h2>
+            <p class="etiket">Hafta 3</p>
+            <p>Tarayıcının sunucuya "bana şunu ver" diye gönderdiği mesaj. İçinde ne istediğimiz (GET, POST gibi) ve
+                hangi sayfayı istediğimiz yazıyor, sunucu da buna cevap dönüyor.</p>
+            <p class="ornek"><strong>Örnek:</strong> Restoranda garsona sipariş vermek gibi. Ben çorba istiyorum, garson
+                mutfağa iletip getiriyor. Tarayıcı da sayfayı istiyor, sunucu gönderiyor.</p>
+        </article>
+        <article class="kart">
+            <h2>CSS seçici <span class="ingilizce">CSS Selector</span></h2>
+            <p class="etiket">Hafta 5</p>
+            <p>CSS'te stili hangi elemanlara uygulayacağımı seçtiğim kısım. Etiket adıyla (p), class ile (.kutu) ya da
+                id ile (#baslik) seçebiliyorum.</p>
+            <p class="ornek"><strong>Örnek:</strong> Sınıfta öğretmenin "gözlüklüler ayağa kalksın" demesi gibi. Ben de
+                "p { color: red; }" yazınca sayfadaki bütün paragraflar kırmızı oluyor.</p>
+        </article>
+        <article class="kart">
+            <h2>Kutu modeli <span class="ingilizce">Box Model</span></h2>
+            <p class="etiket">Hafta 5</p>
+            <p>Sayfadaki her elemanın aslında bir kutu gibi düşünülmesi. İçeride içerik var, onun etrafında padding (iç
+                boşluk), sonra border (kenarlık), en dışta da margin (dış boşluk) var.</p>
+            <p class="ornek"><strong>Örnek:</strong> Kargo kutusu gibi düşündüm. İçindeki ürün içerik, ürünün
+                etrafındaki köpükler padding, kutunun kartonu border, kutuyla diğer kutular arasındaki boşluk da margin.
+            </p>
+        </article>
+        <article class="kart">
+            <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
+            <p class="etiket">Hafta 7</p>
+            <p>JSON, verileri düzenli bir şekilde yazıp saklamaya ve göndermeye yarayan bir metin biçimi. "anahtar":
+                değer şeklinde yazılıyor, hem insanlar okuyabiliyor hem de programlar kolayca anlayabiliyor.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir form doldurmak gibi. "Ad: Azra, Bölüm: Bilgisayar" yazmak
+                yerine {"ad": "Azra", "bolum": "Bilgisayar"} yazılıyor.</p>
+        </article>
+        <article class="kart">
+            <h2>fetch <span class="ingilizce">Fetch API</span></h2>
+            <p class="etiket">Hafta 7</p>
+            <p>JavaScript'te başka bir adresten veri istemek için kullanılan fonksiyon. Cevap hemen gelmediği için sayfa
+                donmadan bekliyor, veri gelince .then() ya da await ile kullanıyorum.</p>
+            <p class="ornek"><strong>Örnek:</strong> İnternetten sipariş vermek gibi. Siparişi veriyorum ama kargo
+                gelene kadar başka işlerimi yapıyorum, gelince açıyorum.</p>
+        </article>
+    </main>
+
 </body>
 
 </html>
