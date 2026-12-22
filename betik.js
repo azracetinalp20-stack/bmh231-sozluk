@@ -1,8 +1,11 @@
 let kavramlar = [];
+let seciliHafta = "tumu";
+
 const durum = document.querySelector("#durum");
 const sayac = document.querySelector("#sayac");
 const kapsayici = document.querySelector(".kartlar");
 const arama = document.querySelector("#arama");
+const haftaDugmeleri = document.querySelectorAll("button[data-hafta]");
 
 // Verilen listedeki her kavram için bir kart oluşturur
 function kartlariCiz(liste) {
@@ -43,20 +46,38 @@ function kartlariCiz(liste) {
     }
 }
 
-// Arama kutusundaki yazıya göre listeyi süzer ve kartları yeniden çizer
+// Seçili haftaya ve arama kutusuna göre listeyi süzer, kartları yeniden çizer
 function listeyiGuncelle() {
     const aranan = arama.value.trim().toLocaleLowerCase("tr");
 
     const sonuc = kavramlar.filter(function (kavram) {
+        const haftaUyuyor = seciliHafta === "tumu" || String(kavram.hafta) === seciliHafta;
+
         const terim = kavram.terim.toLocaleLowerCase("tr");
         const tanim = kavram.tanim.toLocaleLowerCase("tr");
-        return terim.includes(aranan) || tanim.includes(aranan);
+        const aramaUyuyor = terim.includes(aranan) || tanim.includes(aranan);
+
+        return haftaUyuyor && aramaUyuyor;
     });
 
     kartlariCiz(sonuc);
 }
 
 arama.addEventListener("input", listeyiGuncelle);
+
+// Hafta düğmesine tıklanınca o haftayı seçer
+for (const dugme of haftaDugmeleri) {
+    dugme.addEventListener("click", function () {
+        seciliHafta = dugme.dataset.hafta;
+
+        for (const d of haftaDugmeleri) {
+            d.classList.remove("secili");
+        }
+        dugme.classList.add("secili");
+
+        listeyiGuncelle();
+    });
+}
 
 // kavramlar.json dosyasını çeker, gelince kartları çizer
 async function kavramlariYukle() {
