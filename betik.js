@@ -94,3 +94,16 @@ async function kavramlariYukle() {
 }
 
 kavramlariYukle();
+
+// Tema düğmesi: açık ve koyu tema arasında geçiş yapar
+const temaDugmesi = document.querySelector("#tema");
+
+temaDugmesi.addEventListener("click", function () {
+    document.body.classList.toggle("koyu");
+
+    if (document.body.classList.contains("koyu")) {
+        temaDugmesi.textContent = "Açık tema";
+    } else {
+        temaDugmesi.textContent = "Koyu tema";
+    }
+});

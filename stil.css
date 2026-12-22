@@ -58,3 +58,18 @@ body {
     background-color: #2563eb;
     color: white;
 }
+
+body.koyu {
+    background-color: #1e1e1e;
+    color: #eeeeee;
+}
+
+body.koyu .kart {
+    background-color: #2d2d2d;
+    border-color: #444444;
+}
+
+body.koyu .ingilizce,
+body.koyu .ornek {
+    color: #bbbbbb;
+}
