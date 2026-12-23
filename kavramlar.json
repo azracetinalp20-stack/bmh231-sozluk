@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Başkalarının yazdığı hazır paketleri projemize indirmemizi sağlıyor.",
     "ornek": "Telefondaki uygulama mağazası gibi, lazım olanı indiriyorsun."
+  },
+  {
+    "id": 26,
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub'daki repomuzu ücretsiz şekilde internette site olarak yayınlamamızı sağlayan özellik. Ayrıca hosting almaya gerek kalmıyor ama sadece HTML, CSS, JS gibi statik dosyalarda çalışıyor.",
+    "ornek": "bmh231-sozluk repomda Settings > Pages kısmından main branch'i seçince sitem linkten açılabiliyor."
+  },
+  {
+    "id": 27,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "CSS'te kutuları yan yana ya da alt alta kolayca dizmeye yarayan düzen sistemi. Hizalama ve ortalama işini baya kolaylaştırıyor.",
+    "ornek": ".arac-cubugu { display: flex; gap: 8px; } yazınca arama kutusu ve hafta düğmeleri yan yana diziliyor."
+  },
+  {
+    "id": 28,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Sayfada olan şeylere denir, mesela butona tıklamak, klavyeden tuşa basmak ya da sayfanın yüklenmesi. JavaScript ile bunları dinleyip bir şey yaptırabiliyoruz.",
+    "ornek": "buton.addEventListener(\"click\", () => alert(\"Tıkladın!\")); butona basınca mesaj çıkıyor."
+  },
+  {
+    "id": 29,
+    "terim": "async/await",
+    "ingilizce": "Async/Await",
+    "hafta": 7,
+    "tanim": "Zaman alan işlemleri (veri çekmek gibi) daha okunaklı yazmamızı sağlıyor. await, sonuç gelene kadar o fonksiyonu bekletiyor ama sayfa donmuyor. await'i normalde async fonksiyonun içinde kullanıyoruz.",
+    "ornek": "async function getir() { const cevap = await fetch(\"veri.json\"); const veri = await cevap.json(); console.log(veri); }"
+  },
+  {
+    "id": 30,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Hemen bitmeyen bir işin sonucunu sonradan vereceğini söyleyen nesne. Yani bir nevi söz, ya tutuluyor (resolve) ya da hata veriyor (reject).",
+    "ornek": "fetch(\"veri.json\").then(c => c.json()).then(v => console.log(v)).catch(() => console.log(\"Hata oldu\")); fetch bize Promise döndürüyor."
   }
 ]
